@@ -60,8 +60,8 @@
         'html[data-cx-mode="day"] .text-white { color: #1A2230 !important; }',
         'html[data-cx-mode="day"] .text-gray-300 { color: #3A4552 !important; }',
         'html[data-cx-mode="day"] .text-gray-400 { color: #55606F !important; }',
-        'html[data-cx-mode="day"] .text-gray-500 { color: #7C8798 !important; }',
-        'html[data-cx-mode="day"] .text-gray-600 { color: #8A94A3 !important; }',
+        'html[data-cx-mode="day"] .text-gray-500 { color: #55606F !important; }',
+        'html[data-cx-mode="day"] .text-gray-600 { color: #64707F !important; }',
         /* ---------------- 线 ---------------- */
         'html[data-cx-mode="day"] .border-gray-700 { border-color: rgba(15,23,42,.12) !important; }',
         'html[data-cx-mode="day"] .border-gray-800 { border-color: rgba(15,23,42,.10) !important; }',
@@ -126,6 +126,21 @@
         '#cx-mode-btn i{font-size:12px}',
         'html[data-cx-mode="day"] #cx-mode-btn{border-color:rgba(15,23,42,.18);color:#55606F}',
         'html[data-cx-mode="day"] #cx-mode-btn:hover{border-color:#1E6FD9;color:#1E6FD9;background:rgba(30,111,217,.07)}',
+    '/* CX-DAY-EXTRA */',
+    'html[data-cx-mode="day"] .bg-gray-700 { background-color: #E9EDF3 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-500 { background-color: #EEF1F5 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-600 { background-color: #E9EDF3 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-800 { background-color: #E4E9F0 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-900 { background-color: #DDE3EC !important; }',
+    'html[data-cx-mode="day"] .bg-slate-700 { background-color: #E9EDF3 !important; }',
+    'html[data-cx-mode="day"] .bg-slate-800 { background-color: #E4E9F0 !important; }',
+    'html[data-cx-mode="day"] .bg-slate-900 { background-color: #DDE3EC !important; }',
+    'html[data-cx-mode="day"] .bg-blue-900\/30 { background-color: rgba(59,130,246,.10) !important; }',
+    'html[data-cx-mode="day"] .bg-green-900\/30 { background-color: rgba(34,197,94,.10) !important; }',
+    'html[data-cx-mode="day"] .bg-yellow-900\/30 { background-color: rgba(234,179,8,.12) !important; }',
+    'html[data-cx-mode="day"] .bg-red-900\/30 { background-color: rgba(239,68,68,.10) !important; }',
+    'html[data-cx-mode="day"] .bg-blue-900 { background-color: #DBEAFE !important; }',
+    'html[data-cx-mode="day"] .bg-gray-900\/50 { background-color: rgba(15,23,42,.06) !important; }',
         /* 切模式时的短促过渡（一次性的，不是常驻闪烁） */
         'html.cx-mode-anim,html.cx-mode-anim *{transition:background-color .22s ease,color .22s ease,border-color .22s ease !important}'
     ].join('\n');
@@ -240,6 +255,10 @@
     else boot();
 })();
     </script>
+    <!-- 日间/夜间模式 -->
+    <!-- 日间/夜间模式 -->
+    <!-- 日间/夜间模式 -->
+    <!-- 日间/夜间模式 -->
     <!-- 日间/夜间模式 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -3565,7 +3584,7 @@ nav a:hover::before { height: 62%; box-shadow: 0 0 8px rgba(61,155,255,.8); }
                                 <h3 class="text-2xl font-medium text-white mb-3">关于我们</h3>
                                 <p class="text-gray-400 leading-relaxed">
                                     一支把<strong class="text-primary-500">真实车机数据</strong>做进诊断系统的三人团队。
-                                    我们不满足于演示级的数据 —— 系统自立项起就<strong class="text-primary-500">直接接入国汽智联「智能网联汽车技术平台」</strong>，
+                                    我们不满足于演示级的数据 —— 系统自立项起就<strong class="text-primary-500">直接接入实训平台的整车 CAN 总线与 ROS 域控</strong>，
                                     用真车、真总线、真传感器打磨每一处诊断逻辑。
                                 </p>
                             </div>
@@ -3616,8 +3635,7 @@ nav a:hover::before { height: 62%; box-shadow: 0 0 8px rgba(61,155,255,.8); }
                             <span class="flex-1 border-t border-gray-700 ml-4"></span>
                         </div>
                         <h3 class="text-lg font-medium text-white mb-2">研发过程</h3>
-                        <p class="text-sm text-gray-400 mb-8">从"数据看得见但用不上"，到能在检测工位跑起来。</p>
-                        <div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">起点 · 发现问题</p><p class="text-white font-medium mb-2">发现问题</p><p class="text-sm text-gray-400 leading-relaxed mb-2">车机数据"看得见、用不上"：原厂工具只能显示，不能诊断，更不能追溯。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：把总线数据变成可判断的结论</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段一 · 打通 CAN 总线</p><p class="text-white font-medium mb-2">打通 CAN 总线</p><p class="text-sm text-gray-400 leading-relaxed mb-2">USBCAN-II @500 kbps 接入整车 CAN，逐字节实测标定报文含义（车速、档位、EPB、巡航、踏板、转向、四轮轮速、横摆）。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：60+ 报文 ID 可读、可解释</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段二 · 接入 ROS 域控</p><p class="text-white font-medium mb-2">接入 ROS 域控</p><p class="text-sm text-gray-400 leading-relaxed mb-2">直连车机 ROS Master，订阅 89 个话题 / 33 个节点，把组合导航、里程、感知与系统故障汇到同一屏。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：感知与底盘数据统一时基</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段三 · 多总线扩展</p><p class="text-white font-medium mb-2">多总线扩展</p><p class="text-sm text-gray-400 leading-relaxed mb-2">把诊断链路铺到电池 CAN、底盘 CAN、车身 CAN、智能 CAN 与私有 CAN；接入 32 线激光雷达、毫米波雷达、超声波雷达。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：6 类总线 + 3 类传感器</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段四 · 从数据到诊断</p><p class="text-white font-medium mb-2">从数据到诊断</p><p class="text-sm text-gray-400 leading-relaxed mb-2">对接车机 fault_info / fault_alarm，构建故障知识库与大模型问答，输出可执行的维修步骤。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：故障可溯、步骤可执行</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段五 · 工程化打磨</p><p class="text-white font-medium mb-2">工程化打磨</p><p class="text-sm text-gray-400 leading-relaxed mb-2">离线单文件部署、日间/夜间双主题、桥接开机自启、一键启动 —— 把实验室原型做成能在检测工位跑的东西。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：拷过去就能用</p></div></div>
+                        <div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">起点 · 发现问题</p><p class="text-white font-medium mb-2">发现问题</p><p class="text-sm text-gray-400 leading-relaxed mb-2">车机数据看不见、用不到，检测工具混乱</p><p class="text-xs font-mono text-secondary-500">▸ 产出：把总线数据变成可判断的结论</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段一 · 打通 CAN 总线</p><p class="text-white font-medium mb-2">打通 CAN 总线</p><p class="text-sm text-gray-400 leading-relaxed mb-2">USBCAN-II @500 kbps 接入整车 CAN，逐字节实测标定报文含义（车速、档位、EPB、巡航、踏板、转向、四轮轮速、横摆）。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：60+ 报文 ID 可读、可解释</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段二 · 接入 ROS 域控</p><p class="text-white font-medium mb-2">接入 ROS 域控</p><p class="text-sm text-gray-400 leading-relaxed mb-2">直连车机 ROS Master，订阅 89 个话题 / 33 个节点，把组合导航、里程、感知与系统故障汇到同一屏。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：感知与底盘数据统一时基</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段三 · 多总线扩展</p><p class="text-white font-medium mb-2">多总线扩展</p><p class="text-sm text-gray-400 leading-relaxed mb-2">把诊断链路铺到电池 CAN、底盘 CAN、车身 CAN、智能 CAN 与私有 CAN；接入 32 线激光雷达、毫米波雷达、超声波雷达。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：6 类总线 + 3 类传感器</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段四 · 从数据到诊断</p><p class="text-white font-medium mb-2">从数据到诊断</p><p class="text-sm text-gray-400 leading-relaxed mb-2">对接车机 fault_info / fault_alarm，构建故障知识库与大模型问答，输出可执行的维修步骤。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：故障可溯、步骤可执行</p></div><div class="relative pl-8 pb-7 border-l border-gray-700 last:border-l-transparent last:pb-0"><span class="absolute -left-[5px] top-1 w-2.5 h-2.5 bg-primary-500"></span><p class="font-mono text-xs tracking-[0.2em] text-primary-500 mb-1">阶段五 · 工程化打磨</p><p class="text-white font-medium mb-2">工程化打磨</p><p class="text-sm text-gray-400 leading-relaxed mb-2">离线单文件部署、日间/夜间双主题、桥接开机自启、一键启动 —— 把实验室原型做成能在检测工位跑的东西。</p><p class="text-xs font-mono text-secondary-500">▸ 产出：拷过去就能用</p></div></div>
                     </div>
 
                     <!-- 核心团队 -->

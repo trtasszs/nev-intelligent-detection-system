@@ -57,8 +57,8 @@
         'html[data-cx-mode="day"] .text-white { color: #1A2230 !important; }',
         'html[data-cx-mode="day"] .text-gray-300 { color: #3A4552 !important; }',
         'html[data-cx-mode="day"] .text-gray-400 { color: #55606F !important; }',
-        'html[data-cx-mode="day"] .text-gray-500 { color: #7C8798 !important; }',
-        'html[data-cx-mode="day"] .text-gray-600 { color: #8A94A3 !important; }',
+        'html[data-cx-mode="day"] .text-gray-500 { color: #55606F !important; }',
+        'html[data-cx-mode="day"] .text-gray-600 { color: #64707F !important; }',
         /* ---------------- 线 ---------------- */
         'html[data-cx-mode="day"] .border-gray-700 { border-color: rgba(15,23,42,.12) !important; }',
         'html[data-cx-mode="day"] .border-gray-800 { border-color: rgba(15,23,42,.10) !important; }',
@@ -123,6 +123,21 @@
         '#cx-mode-btn i{font-size:12px}',
         'html[data-cx-mode="day"] #cx-mode-btn{border-color:rgba(15,23,42,.18);color:#55606F}',
         'html[data-cx-mode="day"] #cx-mode-btn:hover{border-color:#1E6FD9;color:#1E6FD9;background:rgba(30,111,217,.07)}',
+    '/* CX-DAY-EXTRA */',
+    'html[data-cx-mode="day"] .bg-gray-700 { background-color: #E9EDF3 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-500 { background-color: #EEF1F5 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-600 { background-color: #E9EDF3 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-800 { background-color: #E4E9F0 !important; }',
+    'html[data-cx-mode="day"] .bg-gray-900 { background-color: #DDE3EC !important; }',
+    'html[data-cx-mode="day"] .bg-slate-700 { background-color: #E9EDF3 !important; }',
+    'html[data-cx-mode="day"] .bg-slate-800 { background-color: #E4E9F0 !important; }',
+    'html[data-cx-mode="day"] .bg-slate-900 { background-color: #DDE3EC !important; }',
+    'html[data-cx-mode="day"] .bg-blue-900\/30 { background-color: rgba(59,130,246,.10) !important; }',
+    'html[data-cx-mode="day"] .bg-green-900\/30 { background-color: rgba(34,197,94,.10) !important; }',
+    'html[data-cx-mode="day"] .bg-yellow-900\/30 { background-color: rgba(234,179,8,.12) !important; }',
+    'html[data-cx-mode="day"] .bg-red-900\/30 { background-color: rgba(239,68,68,.10) !important; }',
+    'html[data-cx-mode="day"] .bg-blue-900 { background-color: #DBEAFE !important; }',
+    'html[data-cx-mode="day"] .bg-gray-900\/50 { background-color: rgba(15,23,42,.06) !important; }',
         /* 切模式时的短促过渡（一次性的，不是常驻闪烁） */
         'html.cx-mode-anim,html.cx-mode-anim *{transition:background-color .22s ease,color .22s ease,border-color .22s ease !important}'
     ].join('\n');
